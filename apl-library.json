@@ -1,20 +1,20 @@
 {
-  "name": "bubble_analysis",
-  "package": "bubble-analysis",
-  "version": "1.0.0",
-  "title": "مكتبة bubble_analysis — مكتبة bubble للغة APL للغة APL",
-  "description": "مكتبة bubble للغة APL. كلمات عربية للغة APL تلف حزمة bubble.",
-  "entry": "bubble_analysis_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "bubble-analysis"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "bubble_analysis"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-bubble_analysis"
+ "name": "bubble_analysis",
+ "package": "bubble-analysis",
+ "version": "1.0.0",
+ "title": "مكتبة bubble_analysis للغة APL",
+ "description": "مكتبة bubble للغة APL. كلمات عربية للغة APL تلف حزمة bubble.",
+ "entry": "bubble_analysis_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "bubble-analysis"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "bubble_analysis"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-bubble_analysis"
 }
